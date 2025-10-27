@@ -1,0 +1,147 @@
+{
+    "pregunta": "¿Tu carta es tropa, hechizo o estructura?",
+    "opciones": {
+        "tropa": {
+            "pregunta": "¿Ataca cuerpo a cuerpo o a distancia?",
+            "opciones": {
+                "cuerpo a cuerpo": {
+                    "pregunta": "¿Es tanque o atacante?",
+                    "opciones": {
+                        "tanque": {
+                            "pregunta": "¿Es lento o rápido?",
+                            "opciones": {
+                                "lento": {
+                                    "pregunta": "¿Su rol principal es absorber daño?",
+                                    "opciones": {
+                                        "si": "Gigante",
+                                        "no": "Barril_de_duendes"
+                                    }
+                                },
+                                "rapido": {
+                                    "pregunta": "¿Tiene ataque de alto daño por golpe?",
+                                    "opciones": {
+                                        "si": "Mini_Pekka",
+                                        "no": "Caballero"
+                                    }
+                                }
+                            }
+                        },
+                        "atacante": {
+                            "pregunta": "¿Carga antes de golpear (tiene carga)?",
+                            "opciones": {
+                                "si": {
+                                    "pregunta": "¿Es una carga con salto o frontal?",
+                                    "opciones": {
+                                        "frontal": "Principe",
+                                        "salto": "Megacaballero"
+                                    }
+                                },
+                                "no": {
+                                    "pregunta": "¿Ataca a varias unidades o solo a una?",
+                                    "opciones": {
+                                        "varias": "Valquiria",
+                                        "una": "P.E.K.K.A"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "a distancia": {
+                    "pregunta": "¿Hace daño en área o a un objetivo?",
+                    "opciones": {
+                        "area": {
+                            "pregunta": "¿Ataca también a unidades aéreas?",
+                            "opciones": {
+                                "si": {
+                                    "pregunta": "¿Es de la realeza?",
+                                    "opciones": {
+                                        "sí": "Princesa",
+                                        "no": "Mago"
+                                    }
+                                },
+                                "no": "Bombardero"
+                            }
+                        },
+                        "un objetivo": {
+                            "pregunta": "¿Tiene alto alcance pero baja vida?",
+                            "opciones": {
+                                "si": "Mosquetera",
+                                "no": "Arquera"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "hechizo": {
+            "pregunta": "¿Es de daño directo, daño en área o apoyo?",
+            "opciones": {
+                "directo": {
+                    "pregunta": "¿Es de alto coste o bajo coste?",
+                    "opciones": {
+                        "alto": "Cohete",
+                        "bajo": "Flechas"
+                    }
+                },
+                "area": {
+                    "pregunta": "¿Hace daño instantáneo o daño prolongado?",
+                    "opciones": {
+                        "instantaneo": "Bola_de_Fuego",
+                        "prolongado": "Veneno"
+                    }
+                },
+                "apoyo": {
+                    "pregunta": "¿Aumenta atributos o controla enemigos?",
+                    "opciones": {
+                        "aumenta": "Furia",
+                        "controla": "Tornado"
+                    }
+                }
+            }
+        },
+        "estructura": {
+            "pregunta": "¿La estructura defiende o genera tropas?",
+            "opciones": {
+                "defiende": {
+                    "pregunta": "¿Hace daño continuo o ráfaga?",
+                    "opciones": {
+                        "continuo": {
+                            "pregunta": "¿Afecta a una sola unidad o varias?",
+                            "opciones": {
+                                "una": "Torre_Infernal",
+                                "varias": "Torre_Bombardera"
+                            }
+                        },
+                        "rafaga": {
+                            "pregunta": "¿Ataca aéreos o terrestres?",
+                            "opciones": {
+                                "aereos": "Tesla",
+                                "terrestres": "Cañón"
+                            }
+                        }
+                    }
+                },
+                "genera": {
+                    "pregunta": "¿Genera unidades de tierra o de aire?",
+                    "opciones": {
+                        "tierra": {
+                            "pregunta": "¿Genera una unidad individual o en oleadas?",
+                            "opciones": {
+                                "individual": "Choza_de_duendes",
+                                "oleadas": "Choza_de_bárbaros"
+                            }
+                        },
+                        "aire": {
+                            "pregunta": "¿Genera una unidad fuerte o varias débiles?",
+                            "opciones": {
+                                "fuerte": "Jaula del Forzudo",
+                                "varias": "Horno_de_espiritus"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
